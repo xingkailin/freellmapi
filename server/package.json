@@ -23,16 +23,16 @@
   "dependencies": {
     "@freellmapi/shared": "*",
     "ajv": "^8.20.0",
-    "compression": "^1.8.0",
+    "compression": "^1.8.2",
     "cors": "^2.8.5",
     "dotenv": "^17.4.2",
     "express": "^5.1.0",
     "helmet": "^8.1.0",
-    "multer": "^2.2.0",
-    "sharp": "^0.35.3",
+    "multer": "^2.5.0",
+    "sharp": "^0.35.5",
     "socks-proxy-agent": "^10.0.0",
-    "undici": "^6.21.0",
-    "zod": "^3.24.4"
+    "undici": "^8.14.1",
+    "zod": "^4.6.7"
   },
   "devDependencies": {
     "@eslint/js": "^9.39.4",
@@ -48,7 +48,7 @@
     "tsx": "^4.19.4",
     "typescript": "^5.8.3",
     "typescript-eslint": "^8.58.0",
-    "vitest": "^3.1.3"
+    "vitest": "^5.1.2"
   },
   "engines": {
     "node": ">=20.18.0 <25.0.0",
